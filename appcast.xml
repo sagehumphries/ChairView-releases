@@ -3,12 +3,12 @@
     <channel>
         <title>ChairView</title>
         <item>
-            <title>1.2</title>
-            <pubDate>Tue, 17 Nov 2026 15:26:05 -0800</pubDate>
-            <sparkle:version>20261117.1525</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <title>1.3</title>
+            <pubDate>Fri, 18 Dec 2026 15:36:45 -0800</pubDate>
+            <sparkle:version>20261218.1535</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/sagehumphries/ChairView-releases/releases/download/v1.2/ChairView-1.2.zip" length="1842953" type="application/octet-stream" sparkle:edSignature="rfUegOHNRUex5iFb2BqDrFW1LbYucUBeqZjGzO2wY1xgyweKxgDNhu/7EAKNk/N9Po5YAJoQQ5dHlYTLaxCIDA=="/>
+            <enclosure url="https://github.com/sagehumphries/ChairView-releases/releases/download/v1.3/ChairView-1.3.zip" length="1952073" type="application/octet-stream" sparkle:edSignature="jP0vfnOtr3GBnxVpdpBjfZZf1I1gnhShIxw8G7/tedSU0gk5Wg8XRSXsLzDdNnxUWcBHyEhGMbpVhy8rSn0IDQ=="/>
         </item>
     </channel>
 </rss>
